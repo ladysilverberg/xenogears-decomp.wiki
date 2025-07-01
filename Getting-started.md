@@ -56,8 +56,11 @@ When we have a rough understand of what functions in an area of a binary or over
 Once we have some symbols we're fairly certain what are and have given them an adequate name, we need to inform splat about it. In the `config` directory, there are symbol files such as `symbol_addrs.slus_006.64.txt`. These contain names of symbols and their corresponding addresses. Splat will then use these symbols during splitting, and in turn we can define and use them in our header and source files.
 
 ### Importing existing symbols into Ghidra
-We currently don't have a shared Ghidra project. This means that when you load the main binary and overlays into Ghidra, you will have no symbols. We are currently working on some automation which will parse the `symbol_addrs` files and import those symbols into Ghidra.
+We currently don't have a shared Ghidra project. This means that when you load the main binary and overlays into Ghidra, you will have no symbols. 
 
+However, we have a [script](https://github.com/ladysilverberg/xenogears-decomp/blob/main/tools/scripts/ghidra_import_splat_symbols.py) which can import symbols from the splat symbol files in the `config` directory into your Ghidra project.
+
+In Ghidra, click `Tools -> Script Manager`. Then, right click and choose `New`. Choose `Jython` as script type and give it a name you will remmeber. Then, copy the contents of the linked script above into the code editor which should have appeared to the right. If it hasn't, right click your new script entry and choose `Edit with basic editor`. Finally, press `Ctrl + S` to save, right click the script entry and choose `Run Script`. Once it is done running, you should have imported all the symbols of the symbol file you chose into your project. Repeat for each overlay once you have added them into the project.
 
 ***
 
