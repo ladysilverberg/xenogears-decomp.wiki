@@ -2,6 +2,8 @@
 Welcome to the xenogears-decomp wiki!
 We try to keep all our information about the project and how you can contribute here.
 
+<img src="https://i.imgur.com/FfAa7QA.png" />
+
 ## Where to find us?
 Most of the communication happens on [Discord](https://discord.gg/tch8h5Vw8E) in the **#xenogears** channel.
 
@@ -10,6 +12,14 @@ If you're entirely new to this, the amount of things you need to learn and do ca
 
 First of all, follow the [build instructions](https://github.com/ladysilverberg/xenogears-decomp/wiki/Building). Once you have a matching build, you can have a look at [how you can match your first function](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started).
 
+## What is matching decompilation?
+A common misunderstanding we often see is that decompilation, or matching decompilation is the same as porting to PC. **This is not true.**
+
+Decompilation is the process of going from compiled machine code, in this case MIPS R3000 assembly back into a higher level programming language something resembling C. This is usually done in order to understand how the game works for some reason.
+
+Matching decompilation takes this a step further. Instead of just decompiling the machine code and spending time understand it, we want to decompile it back into a higher level language **in such a way that when you compile it back into machine code you get the exact same machine code**. By doing this, we go from machine code to more reable code while ensuring it works *exactly* the same way as the original code. In our case, we go from MIPS assembly back to C code. When we compile this C code, we then ensure we get the exact same machine code as the original binary back.
+
+Note that this does not mean that the C code we produce is guaranteed to be the same C code the original developers wrote. This is because there are many different ways of expressing something in C which compiled down to the same machine code. However, we are guaranteed that our C code is semantically equivalent to the original. This means that our C code work the *exact* same way as the C code the original developers wrote, without being the exact same code.
 
 ***
 # Contributing
