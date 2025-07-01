@@ -34,7 +34,7 @@ If you dump the CD, you should have a .BIN and .CUE file. To get the binary, you
 ### Extracting overlays
 In addition to the main binary, Xenogears contains several overlays. Overlays are explained more [here](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started#what-are-overlays), but in summary you will need them to build the entire project.
 
-Currently we don't have ready-made scripts or commands to extract them from the disc for you. However, the code responsible for loading overlays is matched and can be found [here](https://github.com/ladysilverberg/xenogears-decomp/blob/main/src/slus_006.64/main/main_loop.c#L46) and [here](https://github.com/ladysilverberg/xenogears-decomp/blob/main/src/slus_006.64/main/main_loop.c#L107). Based on this, it's possible to write scripts to extract the overlays.
+In order to extract the overlays, use [this script](https://github.com/ladysilverberg/xenogears-decomp/blob/main/tools/scripts/extract_overlays.py). From dumping the disc, you should have a BIN file. Copy the script to where that BIN file is located and rename the BIN file to `Xenogears.bin`. Then, run `python3 extract_overlays.py` in a terminal while you are inside that directory. This should extract and decompress the overlays from the disc. You can then put the supported decompressed overlays into the `disc` directory in the project.
 
 ### Build and match
 Run `make clean-check` to build and check that the built binary matches the original one. If everything goes as expected, you should see `build/out/SLUS_006.64: OK` when building is done.
