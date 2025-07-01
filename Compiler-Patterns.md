@@ -1,0 +1,1 @@
+A place to document common patterns encountered during function matching.
