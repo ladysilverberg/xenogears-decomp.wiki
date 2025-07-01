@@ -8,7 +8,7 @@ Most of the communication happens on [Discord](https://discord.gg/tch8h5Vw8E) in
 ## How do I get started?
 If you're entirely new to this, the amount of things you need to learn and do can be quite overwhelming. Take it one step at a time, and don't hesitate to ask for help on discord if you get stuck.
 
-First of all, follow the [build instructions](https://github.com/ladysilverberg/xenogears-decomp/tree/main?tab=readme-ov-file#building). Once you have a matching build, you can have a look at [how you can match your first function](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started).
+First of all, follow the [build instructions](https://github.com/ladysilverberg/xenogears-decomp/wiki/Building). Once you have a matching build, you can have a look at [how you can match your first function](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started).
 
 
 ***
