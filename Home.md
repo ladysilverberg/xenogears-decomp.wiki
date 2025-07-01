@@ -7,7 +7,8 @@ We try to keep all our information about the project and how you can contribute 
 ## Where to find us?
 Most of the communication happens on [Discord](https://discord.gg/tch8h5Vw8E) in the **#xenogears** channel.
 
-## How do I get started?
+## <img src="https://i.imgur.com/d2LefAs.png" />
+
 If you're entirely new to this, the amount of things you need to learn and do can be quite overwhelming. Take it one step at a time, and don't hesitate to ask for help on discord if you get stuck.
 
 First of all, follow the [build instructions](https://github.com/ladysilverberg/xenogears-decomp/wiki/Building). Once you have a matching build, you can have a look at [how you can match your first function](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started).
@@ -22,7 +23,7 @@ Matching decompilation takes this a step further. Instead of just decompiling th
 Note that this does not mean that the C code we produce is guaranteed to be the same C code the original developers wrote. This is because there are many different ways of expressing something in C which compiled down to the same machine code. However, we are guaranteed that our C code is semantically equivalent to the original. This means that our C code work the *exact* same way as the C code the original developers wrote, without being the exact same code.
 
 ***
-<img src="https://i.imgur.com/0tvDzYB.png" />
+## <img src="https://i.imgur.com/0tvDzYB.png" />
 
 There are several ways you can contribute to this project. If you're interested in helping with one or several of these things, please let us know on Discord and we will do our best to get you up to speed.
 
