@@ -8,6 +8,14 @@ sudo apt update
 sudo apt install git make binutils-mips-linux-gnu cpp-mips-linux-gnu python3 python3-pip python3-venv
 ```
 
+#### Arch
+The MIPS packages are in [AUR](https://aur.archlinux.org/), so you'll need an
+[AUR helper](https://wiki.archlinux.org/title/AUR_helpers). Example uses `paru`.
+```bash
+sudo pacman -S git make python python-pip
+paru -S mipsel-linux-gnu-binutils mipsel-linux-gnu-gcc
+```
+
 ### Clone the repository
 Next, you need to download the project to your system. Do this by cloning the repository with the following command:
 ```bash
