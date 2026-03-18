@@ -23,6 +23,16 @@ Matching decompilation takes this a step further. Instead of just decompiling th
 Note that this does not mean that the C code we produce is guaranteed to be the same C code the original developers wrote. This is because there are many different ways of expressing something in C which compiled down to the same machine code. However, we are guaranteed that our C code is semantically equivalent to the original. This means that our C code work the *exact* same way as the C code the original developers wrote, without being the exact same code.
 
 ***
+## <img src="https://i.imgur.com/GDreCIG.png" />
+
+As a general rule, we disallow usage of large language models (LLMs) in efforts related to the project.
+
+We value of sense of community among contributors, code quality and semantic understanding and feel like LLMs are a detriment to that.
+
+Because of this, we request that you refrain from contributing if your intention is to do so assisted by LLMs.
+Violating this rule will result in a ban from contributing to the project.
+
+***
 ## <img src="https://i.imgur.com/0tvDzYB.png" />
 
 There are several ways you can contribute to this project. If you're interested in helping with one or several of these things, please let us know on Discord and we will do our best to get you up to speed.
