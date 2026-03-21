@@ -45,13 +45,17 @@ In addition to the main binary, Xenogears contains several overlays. Overlays ar
 In order to extract the overlays, use [this script](https://github.com/ladysilverberg/xenogears-decomp/blob/main/tools/scripts/extract_overlays.py). From dumping the disc, you should have a BIN file. Copy the script to where that BIN file is located and rename the BIN file to `Xenogears.bin`. Then, run `python3 extract_overlays.py` in a terminal while you are inside that directory. This should extract and decompress the overlays from the disc. You can then put the supported decompressed overlays into the `disc` directory in the project.
 
 ### Build and match
-Run `make clean-check` to build and check that the built binary matches the original one. If everything goes as expected, you should see `build/out/SLUS_006.64: OK` when building is done.
+Run `make check` to build and check that the built binary matches the original one. If everything goes as expected, you should see `build/out/SLUS_006.64: OK` when building is done.
 
 Additional Make commands:
-* `build`: Builds the executable and overlays.
+* `build`: Builds the executable and overlays without checking if it's matching.
 * `check`: Builds the executable and overlays. After compilation, it compares checksums with the original files.
-* `clean-build`: Clears the project configuration without deleting files.
-* `clean-check`: Clears the project configuration without deleting files. After compilation, it compares checksums with the original files.
+* `clean`: Cleans up all build-related files.
+* `objdiff-config`: Generates JSON config for objdiff.
+* `report`: Generates progress report.
+
+#### For users not on X86-64 Linux
+Our metabuild system Gears comes only with prebuilt binaries for X86-64 Linux in the repository. If you are using another system or architecture or just want to compile your own binary, you need to run `cargo build --release` from inside the `tools/gears` directory. For this to work you need to have [Rust](https://rust-lang.org/learn/get-started/) installed on your system.
 
 ***
 
