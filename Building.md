@@ -37,12 +37,12 @@ Note that each time you open a new terminal, you will need to active your virtua
 ### Set up the ROM
 You need to bring your own ROM. The version currently targeted by the project is SLUS 006.64. The target hashes for the binaries and overlays can be found [here](https://github.com/ladysilverberg/xenogears-decomp/blob/main/config/checksum.sha).
 
-If you dump the CD, you should have a .BIN and .CUE file. To get the binary, you can mount the CD image and copy it to the `disc` folder in the project. If you are on Windows and are unsure of how to mount, you can download and use WinCDEmu and follow their tutorial to mount. On your Linux terminal, please run `sha1sum disc/SLUS_006.64` and verify that the hash is the same as the one above.
+If you dump the CD, you should have a .BIN and .CUE file. To get the binary, you can mount the CD image and copy it to the `disc` folder in the project. If you are on Windows and are unsure of how to mount, you can download and use WinCDEmu and follow their tutorial to mount. On your Linux terminal, please run `sha256sum disc/SLUS_006.64` and verify that the hash is the same as the one above.
 
 ### Extracting overlays
 In addition to the main binary, Xenogears contains several overlays. Overlays are explained more [here](https://github.com/ladysilverberg/xenogears-decomp/wiki/Getting-started#what-are-overlays), but in summary you will need them to build the entire project.
 
-In order to extract the overlays, use [this script](https://github.com/ladysilverberg/xenogears-decomp/blob/main/tools/scripts/extract_overlays.py). From dumping the disc, you should have a BIN file. Copy the script to where that BIN file is located and rename the BIN file to `Xenogears.bin`. Then, run `python3 extract_overlays.py` in a terminal while you are inside that directory. This should extract and decompress the overlays from the disc. You can then put the supported decompressed overlays into the `disc` directory in the project.
+In order to extract the overlays, use [this script](https://github.com/ladysilverberg/xenogears-decomp/blob/main/tools/scripts/extract_overlays.py). From dumping the disc, you should have a BIN file. Then, run `python3 ./tools/scripts/extract_overlays.py <path to xengears disc bin file>` in a terminal while you are inside that directory. This should extract and decompress the overlays from the disc. You can then put the supported decompressed overlays into the `disc` directory in the project.
 
 ### Build and match
 Run `make check` to build and check that the built binary matches the original one. If everything goes as expected, you should see `build/out/SLUS_006.64: OK` when building is done.
